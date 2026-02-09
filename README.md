@@ -1,0 +1,2 @@
+# Driving-Sales-Growth-A-Profitability-Analysis-of-a-Furniture-Store-in-the-United-States
+An end-to-end analysis on profitability analysis for furniture store in United States to drive profitability by applying Linear Regression, Correlation &amp; ANOVA to evaluate the discount-driven pricing (profit leakage caused by over-discounting) translated into discount policy recommendations to improve profitability while sustaining sales volume.
